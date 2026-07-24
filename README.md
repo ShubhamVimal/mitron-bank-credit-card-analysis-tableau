@@ -2,11 +2,7 @@
 
 An interactive Tableau dashboard that analyzes customer demographics, spending behavior, and market opportunities to support data-driven credit card strategy decisions for Mitron Bank.
 
----
-
-## 🔗 View Interactive Dashboard
-
-Experience the fully interactive dashboard on **[Tableau Public](https://public.tableau.com/views/YourDashboardName)** to explore the visualizations, filters, and insights.
+🔗 **Live Dashboard:** [View on Tableau Public](https://public.tableau.com/views/Mitron_Bank_Credit_Card_Analysis_final/Dashboard-Homepage?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
